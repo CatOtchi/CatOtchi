@@ -13,8 +13,8 @@
 [![LinkedIn ↗](./assets/linkedin-enter.svg)](https://www.linkedin.com/in/benjamin-miles/)
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/calendar-dark-mobile.svg?v=dd706f5cfea8">
-  <source media="(max-width: 600px)" srcset="./assets/calendar-light-mobile.svg?v=f19e7a1222af">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-dark-desktop.svg?v=71576859fab8">
-  <img src="./assets/calendar-light-desktop.svg?v=cdef7a28a326" width="900" alt="253 public contributions in the last year. Contribution snapshot from 2026-12-22.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/calendar-dark-mobile.svg?v=c74b73396b13">
+  <source media="(max-width: 600px)" srcset="./assets/calendar-light-mobile.svg?v=bcd2b042de27">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-dark-desktop.svg?v=e3206c649fd4">
+  <img src="./assets/calendar-light-desktop.svg?v=86ada060c303" width="900" alt="254 public contributions in the last year. Contribution snapshot from 2026-12-23.">
 </picture>
